@@ -1,0 +1,602 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_aqiJ6B": {
+      "type": "image-banner",
+      "blocks": {
+        "text_qwirKC": {
+          "type": "text",
+          "settings": {
+            "text": "RESEARCH-BACKED WELLNESS",
+            "text_style": "body"
+          }
+        },
+        "heading_DEGhYk": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Science of Female Hydration",
+            "heading_size": "h1"
+          }
+        },
+        "text_RhE94y": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "Women's physiological needs shift daily. From hormonal fluctuations to metabolic variances, standard hydration formulas often miss the mark. We've decoded the specific requirements of the female body to optimize performance, cycle health, and daily vitality.",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "text_qwirKC",
+        "heading_DEGhYk",
+        "text_RhE94y"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "custom-class": "cst-design-banner-sec",
+        "image": "shopify://shop_images/bnr_2.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "multicolumn_mQRagV": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_PgUkC7": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Group_1171274755_1.png",
+            "title": "<strong>Clean Ingredients</strong>",
+            "text": "<p>No artificial sweeteners, synthetic dyes, or hidden gums. Every molecule has a purpose.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_KfAHRd": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/heart-new.png",
+            "title": "Clinically Proven",
+            "text": "<p>Formulas tested for maximum<br/>absorption and metabolic synergy<br/>across all ages.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_6nmbkn": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/sparkle1.png",
+            "title": "Female Focused",
+            "text": "<p>Tailored to hormonal and metabolic<br/>needs, respecting the rhythm of your body.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_PgUkC7",
+        "column_KfAHRd",
+        "column_6nmbkn"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "custom-class": "cst-formula-sec",
+        "title": "Our Formula Philosophy",
+        "decs": "<p>We prioritize clean, effective, and bioavailable ingredients. No synthetic fillers, just pure science- backed nutrients designed specifically for the female body.</p>",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "absorption_gap_dhwTLL": {
+      "type": "absorption-gap",
+      "blocks": {
+        "text_block_CBLYFa": {
+          "type": "text_block",
+          "settings": {
+            "text": "Not all supplements are created equal. Many formulas rely on inexpensive mineral oxides that may look good on a label but are poorly absorbed by the body. As a result, much of what you consume can pass through your system without delivering real benefits—leaving you with little more than expensive urine."
+          }
+        },
+        "text_block_WDnyqB": {
+          "type": "text_block",
+          "settings": {
+            "text": "We take a different approach by using citrate and chelated mineral forms, which are scientifically shown to be easier for the body to recognize, absorb, and utilize. These forms are gentler on digestion and more compatible with how your body naturally processes nutrients."
+          }
+        },
+        "text_block_8h8VGc": {
+          "type": "text_block",
+          "settings": {
+            "text": "The result? Better bioavailability, better absorption, and better results. Every ingredient is chosen not just for what it is, but for how effectively your body can actually use it—so your daily supplement truly works for you, not against you."
+          }
+        }
+      },
+      "block_order": [
+        "text_block_CBLYFa",
+        "text_block_WDnyqB",
+        "text_block_8h8VGc"
+      ],
+      "name": "Absorption Gap",
+      "settings": {
+        "heading": "The Absorption Gap: Bioavailability Matters",
+        "image": "shopify://shop_images/Placeholder_Image.png",
+        "bg_color": "#1b7f84",
+        "custom_css_class": "cst--absorption-sec"
+      }
+    },
+    "multicolumn_mLFxKg": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_dYAMjD": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Ellipse_112.png",
+            "title": "Pink Himalayan Salt",
+            "text": "<p>HYDRATION & MINERALS</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_KgTkbE": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Ellipse_113.png",
+            "title": "Raspberry Leaf",
+            "text": "<p>HORMONAL BALANCE</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_NgEfP9": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Ellipse_114.png",
+            "title": "Citrate Electrolytes",
+            "text": "<p>MAX ABSORPTION</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_piUc6z": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Ellipse_115.png",
+            "title": "Vitamin B-Complex",
+            "text": "<p>METABOLIC ENERGY</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_dYAMjD",
+        "column_KgTkbE",
+        "column_NgEfP9",
+        "column_piUc6z"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "custom-class": "cst-ingredient-sec",
+        "title": "Ingredient Deep Dive",
+        "decs": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "circle",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "ingredient_scroll_section_hCTiV7": {
+      "type": "ingredient-scroll-section",
+      "blocks": {
+        "ingredient_Gt4QEA": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Sodium</p>",
+            "description": "<p>Sodium supports hydration, nerve signaling, and muscle function—especially when fluid<br/>needs change across the menstrual cycle, pregnancy, or exercise. Small amounts of<br/>pink Himalayan salt offer a simple, natural source to help keep fluids and muscles<br/>balanced.<br/><strong>Hydration & Fluid Balance</strong><br/>● Hydration isn’t static for women—it shifts with hormones, movement, and life stage. Sodium plays a key role in helping the body absorb and retain water, supporting fluid balance when needs naturally change.<br/>● Across the menstrual cycle, hormonal fluctuations influence how the body<br/>handles fluids. In the luteal phase, systems that regulate sodium and water<br/>become more active—especially during exercise—often increasing hydration<br/>needs. Estrogen and progesterone also affect thirst, sodium retention, and where fluid is distributed throughout the body.<br/>● During pregnancy, fluid demands rise even more. Blood and extracellular fluid<br/>volume expand significantly to support both mother and baby, and the body<br/>intentionally retains more sodium to meet those needs.</p><p><strong> Nerve & Muscle Function</strong><br/>● Sodium works alongside potassium to power nerve signaling and muscle<br/>contraction. When sodium levels are well supported, muscles contract and relax<br/>efficiently—helping reduce the risk of cramps, fatigue, and weakness, particularly during activity or periods of higher fluid loss. </p><p><strong>Why Women May Need More Intentional Sodium Support</strong><br/>● Women’s physiology is dynamic. Smaller average body size, hormonal cycles, and periods of increased fluid loss—like training, travel, or key life stages—can all shift sodium needs. Thoughtful sodium intake helps keep hydration, energy, and performance feeling steady when the body is asking for more.<br/><br/><br/></p>"
+          }
+        },
+        "ingredient_a9egEp": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Potassium</p>",
+            "description": "<p>Potassium supports fluid balance, nerve signaling, and muscle function—especially when women’s bodies are cycling, active, or under everyday stress. A potassium‑rich diet, or modest supplementation when needed, helps keep muscles, nerves, and overall balance feeling steady. <br/><strong>Key role: </strong><br/>fluid balance, nerves, and muscles—especially when women’s needs shift.</p><p><strong>Core points </strong></p><p>Cellular fluid balance & cardiovascular support Potassium is the main intracellular mineral that keeps cells stable, and it works closely <br/>with sodium to maintain the right balance of fluids inside and outside cells. This balance supports healthy blood pressure and cardiovascular function, which is especially useful <br/>when diet or activity patterns change. <br/>● <strong>Why it matters:</strong> low dietary potassium is linked to sodium retention and higher <br/>blood pressure in experimental data—underscoring potassium’s role in keeping <br/>the body’s fluid and pressure systems in check.   <br/>● <strong>Physiology refresher:</strong> potassium is largely stored inside cells and is moved in and out by the sodium‑potassium pump, a system that is essential for nerve and  muscle function.Nerve & muscle function Potassium and sodium together power nerve impulses and muscle contractions. When potassium is supported, nerves fire correctly and muscles contract and relax smoothly—helping reduce cramps, weakness, or fatigue. <br/>● <strong>Exercise link:</strong> potassium shifts during intense activity; proper potassium handling helps limit fatigue and supports blood flow to working muscles.   <br/>● <strong>What low potassium can feel like: </strong>common signs include fatigue, muscle <br/>weakness or spasms, tingling, or even more severe symptoms if levels drop too <br/>far. Deficiency signals to watch for <br/>Low potassium isn’t always obvious at first, but it can show up as: <br/>● Fatigue or extreme tiredness <br/>● Muscle weakness, cramps, or spasms <br/>● Tingling or numbness <br/>● Low blood pressure, lightheadedness, or palpitations in more severe cases <br/>These are real, clinically recognized signs of inadequate potassium or loss of <br/>potassium from the body.   <br/><strong>Why women may need intentional potassium support </strong><br/>Women’s bodies are dynamic. Hormonal rhythms, everyday stress, and activity levels can create times when potassium is especially helpful—whether to keep nerves calm, muscles steady, or blood pressure balanced. <br/>● <strong>Hormonal life stages</strong>: the body’s needs don’t stop at menstruation or pregnancy; potassium plays an ongoing supporting role whenever fluid balance or  cardiovascular function is challenged. <br/>●<strong> Pregnancy and lactation context: </strong>reference values from expert bodies note stable potassium needs during pregnancy but increased needs during lactation due to potassium secreted in breast milk—highlighting a life stage where attention to intake matters.   <br/>Practical, Angel Dust–style takeaway <br/>Potassium is a quiet powerhouse behind fluid balance, nerves, and muscles—exactly what women need when life, hormones, or training push their bodies. Keeping potassium in mind helps support steady energy, fewer cramps or weakness, and more confidence that the body can handle whatever the day, cycle, or season brings.</p>"
+          }
+        },
+        "ingredient_wGdehr": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Magnesium</p>",
+            "description": "<p>Magnesium supports energy, nerves, muscle comfort, and bone strength—especially  when women are active, stressed, or cycling through life stages. A modest, consistent  supply helps keep relaxation, sleep, and movement feeling steady.<br/><br/><strong>Core points<br/>Energy, nerves & muscles        </strong>Magnesium is a critical cofactor for hundreds of enzyme systems involved in energy production, nerve impulse conduction, and muscle contraction. It helps move calcium and potassium across cell membranes, a process essential to normal nerve and muscle<br/>function, and it supports heart rhythm stability. </p><p>● <strong>Why this matters for women:</strong> when life is busy, stress is high, or activity rises, magnesium helps keep nerves calm and muscles working smoothly—reducing the risk of tension, twitching, or fatigue. </p><p><strong>Bone support</strong><br/>Magnesium influences bone formation and affects hormones that regulate bone health, including parathyroid hormone and active vitamin D—key players in maintaining a strong skeleton. Population studies also show positive links between magnesium intake and bone mineral density.<br/>● <strong>Why this matters for women:</strong> bone strength becomes more critical across the menstrual years, during pregnancy, and especially later in life, so magnesium’s support for bone structure is a real asset.<br/><strong>Why women may need intentional magnesium support</strong><br/>Smaller body size, hormone shifts, exercise, and stress can all increase magnesium demand or losses. Thoughtful intake helps maintain calm, energy, and muscle ease when life is busy, training is heavy, or sleep is disrupted.</p>"
+          }
+        },
+        "ingredient_LtpJJ4": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Calcium</p>",
+            "description": "<p>Calcium supports strong bones, muscle function, and normal nerve signaling—especially important for women across life stages, from menstruation to pregnancy to later years.<br/><strong>Core points<br/>Bone strength & structure</strong><br/>Calcium is the main building block of bone. Alongside magnesium, vitamin D, and other nutrients, it supports ongoing bone maintenance and resilience—key for lifelong strength and fewer fractures.<br/>● <strong>What national data shows:</strong> average calcium intake from foods alone is lower for women than men in U.S. surveys, highlighting the importance of mindful intake strategies.<br/><strong>Muscle contraction & nerves</strong><br/>Calcium helps muscles contract and nerves transmit signals—supporting everyday movement, exercise performance, and quick responses from the body.<br/>● <strong>Why this matters for women:</strong> menstrual cycles, pregnancy, or intense training can increase demands on bones, muscles, and nerves—making calcium a steady anchor for daily strength.<br/><strong>Why women may need intentional calcium support</strong><br/>With fluctuating hormones, periods of growth or recovery, and changing dietary patterns, women benefit from keeping calcium top of mind—especially when meals are inconsistent, dairy is limited, or training is high. This supports muscle comfort, bone health, and overall resilience.</p>"
+          }
+        },
+        "ingredient_q4gTwy": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Chromium</p>",
+            "description": "<p>Chromium supports healthy glucose metabolism and may help the body use insulin more efficiently—useful for women seeking steady energy, balanced appetite, and better metabolic support over time.<br/><strong>Core points<br/>Metabolic support</strong><br/>Chromium may potentiate insulin action, helping the body regulate carbohydrate and lipid metabolism. Scientists have proposed that chromium binds to a molecule that can activate insulin receptors, supporting the body’s normal response to meals.<br/>● <strong>Why this matters for women</strong>: hormonal shifts, stress, or busy schedules can challenge stable energy and appetite control—chromium offers a subtle, supportive role in helping maintain steadier metabolic handling of meals.<br/><strong>Balanced intake, not a cure</strong><br/>Evidence on chromium’s essential status and the exact benefits at typical intake levels has evolved. It’s a trace element with proposed metabolic roles, not a standalone fix.<br/>That’s why thoughtful, modest inclusion—paired with diet and lifestyle—is more realistic and brand‑safe.<br/>● <strong>Why this matters for women: </strong>day‑to‑day energy, appetite, and body<br/>composition goals are long‑term challenges; chromium can be a quiet helper, not a magic bullet.<br/><strong>Why women may want mindful chromium support</strong><br/>When energy is inconsistent, cravings spike, or insulin sensitivity dips due to stress or lifestyle, chromium can be a sensible, science‑aligned addition to broader nutrition and wellness habits.<br/></p>"
+          }
+        },
+        "ingredient_rEakny": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Selenium</p>",
+            "description": "<p>Selenium supports thyroid and reproductive health, antioxidant protection, and healthy immune response—especially relevant for women navigating hormonal cycles, stress, and environmental exposure.<br/><strong>Core points<br/>Thyroid & reproductive support</strong><br/>Selenium is a building block of selenoproteins—special proteins that are essential for thyroid hormone metabolism and reproduction. These proteins also help protect DNA<br/>and cells from oxidative damage.<br/>● <strong>Why this matters for women:</strong> thyroid hormones are intimately tied to energy,<br/>mood, menstrual cycles, and pregnancy health. Selenium’s role helps support<br/>those underlying systems, especially when stress or environmental factors<br/>increase demands on the body.<br/><strong>Antioxidant protection & immunity</strong><br/>Selenoproteins help reduce oxidative stress and support immune defenses. This is useful during times of increased physical demand, seasonal illness risk, or when the body is recovering from workouts or long days.<br/>● <strong>Why this matters for women: </strong>menstrual phases, intense training, or travel can raise oxidative load; selenium is a supportive defender that works quietly behind the scenes.<br/><strong>Why women may need intentional selenium support</strong><br/>Modern diets or soils vary in selenium content, and certain life stages or stressors can raise need for antioxidant support. Modest, reliable selenium intake supports overall balance—particularly when women want to feel steady, resilient, and protected, not drained or fragile.</p>"
+          }
+        },
+        "ingredient_afEr49": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Zinc</p>",
+            "description": "<p>Zinc supports immune function, wound healing, hormone balance, and healthy cell growth—especially useful for women managing stress, periods, or active lifestyles.<br/><strong>Core points<br/>Immune, repair, & growth support</strong><br/>Zinc is involved in catalytic activity for hundreds of enzymes, supports immune function, and helps with protein and DNA synthesis, wound healing, and cell signaling. It’s also essential for growth and development across life stages.<br/>● <strong>Why this matters for women: </strong>menstrual cycles, pregnancy, or even intense training can require more repair and recovery. Zinc helps the body rebuild tissue, support immunity, and maintain healthy cellular processes while daily life keeps moving.<br/><strong>Hormonal and metabolic balance</strong><br/>While zinc’s role spans many systems, it is especially relevant during hormone‑sensitive phases—supporting the body’s capacity to handle stress, maintain skin health, and support reproductive tissues.<br/>● <strong>Why this matters for women:</strong>balanced zinc helps keep the body in a healthier<br/>baseline state, making it easier to handle fluctuating hormones, environmental<br/>stress, and lifestyle demands.<br/><strong>Why women may need intentional zinc support</strong><br/>Diet patterns, digestive health, or high physical demand can affect zinc status. As a trace mineral, it can be depleted or absorbed less efficiently in some situations.<br/>Thoughtful zinc inclusion—paired with overall nutrition—helps women maintain<br/>immunity, recovery, and steady function when life is intense.</p>"
+          }
+        },
+        "ingredient_7EbGcT": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Iodide</p>",
+            "description": "<p>Iodide supports thyroid hormones, metabolism, and healthy growth—especially important for women during pregnancy, lactation, and times of hormonal change.<br/><strong>Key role:</strong><br/>thyroid function, metabolism, and development.<br/><strong>Core points<br/>Thyroid hormone support</strong><br/>Iodide is the form of iodine the body uses to make thyroid hormones T3 and T4. These hormones regulate metabolism, energy use, and many biochemical reactions—so adequate iodide intake underpins how efficiently the body converts food to energy and<br/>supports overall vitality. When iodide is too low, the body increases thyroid‑stimulating hormone to keep producing hormones, which can lead to enlarged thyroid tissue.<br/><strong>Pregnancy and growth relevance</strong><br/>Thyroid hormones are critical for proper growth and central nervous system<br/>development in fetuses and infants. That makes iodide particularly important for women who are pregnant or breastfeeding, because supporting healthy thyroid function supports both mother and baby.<br/><strong>Why women may need intentional iodide support</strong><br/>Dietary iodide varies by region, soil, and food choices. Women in pregnancy or<br/>lactation, or those with limited intake of iodized salt or iodine‑rich foods, may need mindful intake to help maintain steady thyroid function and support energy, mood, and growth across life stages.</p>"
+          }
+        },
+        "ingredient_9brjxH": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Manganese</p>",
+            "description": "<p>Manganese supports energy production, antioxidant defense, bone formation, and<br/>reproductive health—useful for women managing stress, movement, and longer-term wellness.<br/><strong>Key role:</strong> enzyme cofactor, metabolism, antioxidants, and bone support.<br/><strong>Core points<br/>Enzyme support for metabolism and antioxidant defense</strong><br/>Manganese is a cofactor for many enzymes involved in amino acid, cholesterol, glucose, and carbohydrate metabolism, as well as reactive oxygen species scavenging—meaning it helps both energy use and protection against oxidative stress.<br/>It also plays roles in bone formation, reproduction, and immune response.<br/><strong>Blood clotting and tissue health</strong><br/>Manganese contributes to blood clotting and hemostasis alongside vitamin K,<br/>supporting healthy tissue repair and maintenance.<br/><strong>Why women may want mindful manganese support</strong><br/>Women balancing training, daily stress, or periods of higher metabolic demand can benefit from nutrients that help energy production and antioxidant defense. Manganese is one such trace mineral—quietly supporting systems that keep cells, bones, and reproductive tissues functioning well over time.</p>"
+          }
+        },
+        "ingredient_HyHTNi": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Choline</p>",
+            "description": "<p>Choline supports cell membranes, brain and nerve signaling, memory, and<br/>mood—especially useful for women across the menstrual cycle, pregnancy, and everyday stress.<br/><strong>Key role: </strong>cell structure, neurotransmission, and methyl metabolism<br/><strong>Core points<br/>Cell membranes and methyl support</strong><br/>Choline is essential for building phospholipids that make up cell membranes. It’s also a source of methyl groups needed for many metabolic steps, helping maintain structural integrity of every plant and animal cell.<br/><strong>Brain, memory, and muscle control</strong><br/>Choline is needed to produce acetylcholine, a neurotransmitter vital for memory, mood, muscle control, and broader nervous system function—core aspects of daily mental and physical performance.<br/><strong>Endogenous production is not enough</strong><br/>The body can make some choline, but not enough to meet needs, so dietary intake is required. This underscores why women should be mindful of choline sources in food or supplementation, especially when demands rise.<br/><strong>Why women may need intentional choline support</strong><br/>During pregnancy and lactation, and in times of high mental or physical demand, choline supports both maternal and fetal brain health, plus everyday cognitive function.<br/>Thoughtful intake helps maintain clarity, mood balance, and neuromuscular control when life is busy.</p>"
+          }
+        },
+        "ingredient_W7PjNi": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Copper</p>",
+            "description": "<p>Copper supports energy production, iron use, connective tissue, and nervous system health—helpful for women managing energy, recovery, and hormonal cycles.<br/><strong>Key role: </strong>enzyme cofactor, iron metabolism, connective tissue, and neurotransmitter support<br/><strong>Core points<br/>Energy and iron metabolism</strong><br/>Copper is an essential cofactor for enzymes involved in energy production and iron metabolism. One key copper‑containing protein, ceruloplasmin, plays a central role in<br/>iron handling in the blood. This helps maintain healthy iron distribution and supports overall energy.<br/><strong>Connective tissue and neurotransmitters</strong><br/>Copper‑dependent enzymes contribute to connective tissue synthesis and<br/>neurotransmitter production, supporting skin, joints, and nervous system function—important for women who train, carry physical loads, or manage life‑stage changes.<br/><strong>Why women may need mindful copper support</strong><br/>Women with higher physical demands, lower dietary variety, or certain digestive issues may benefit from attention to copper intake. Copper works behind the scenes with iron and other minerals to support healthy, steady energy and tissue repair.</p>"
+          }
+        },
+        "ingredient_6zAanm": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Boron</p>",
+            "description": "<p>Boron supports bone metabolism, hormone function, and overall resilience—an emerging trace element of interest for women’s long‑term health.<br/><strong>Key role:</strong><br/>emerging support for bone, hormones, and metabolism<br/><strong>Core points<br/>Potential roles in human health</strong><br/>Boron is not classified as an essential nutrient for humans, but it may have beneficial effects on reproduction and development, calcium metabolism, bone formation, brain function, insulin and energy substrate metabolism, immunity, and the function of steroid hormones such as vitamin D and estrogen. This makes it a trace element of scientific<br/>interest, particularly for women’s health and bone support.<br/><strong>Why boron is included thoughtfully</strong><br/>Because evidence is still emerging, boron is best viewed as a supportive trace mineral—useful in small, considered amounts to complement a diet rich in fruits, vegetables, and other micronutrients. Its potential links to bone and hormone function align with women’s needs across life stages.<br/><strong>Why women may consider boron</strong><br/>Women aiming to support bone health, hormone balance, or metabolic resilience can benefit from trace minerals that work alongside calcium, magnesium, and vitamin D. Boron fits into that broader, long‑term strategy without being a primary driver on its own.</p>"
+          }
+        },
+        "ingredient_CWmLN3": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Iron</p>",
+            "description": "<p>Iron supports oxygen transport, energy, and healthy blood—especially critical for<br/>women during menstruation, pregnancy, and high physical demand.<br/><strong>Key role:</strong><br/>oxygen delivery, muscle metabolism, growth, and development<br/><strong>Core points<br/>Oxygen transport and muscle support</strong><br/>Iron is an essential component of hemoglobin, the protein in red blood cells that carries oxygen from the lungs to tissues. It’s also part of myoglobin, which helps provide oxygen to muscles—directly supporting stamina, strength, and recovery.<br/><strong>Growth, neurological development, and hormones</strong><br/>Iron is necessary for physical growth, neurological development, cell function, and the synthesis of some hormones. These are foundational to overall health, energy, and mental performance—making iron a linchpin micronutrient for women across all life stages.<br/><strong>Why women often need intentional iron support</strong><br/>Menstrual blood loss, pregnancy, and intense training raise iron needs. Women with lower dietary intake, heavy menstruation, or prolonged physical activity are at higher risk of inadequate iron—leading to fatigue, weakness, and reduced performance.<br/>Thoughtful intake supports steady energy, clearer thinking, and healthier overall function.</p>"
+          }
+        },
+        "ingredient_QNN6HD": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>B1 — Thiamin</p>",
+            "description": "<p>B1 supports steady energy, healthy nerve signaling, and clear thinking—especially when women are busy, stressed, or physically active.<br/><strong>Key role</strong><br/>Energy metabolism & nervous system support<br/><strong>Core points</strong><br/>● <strong>Energy production</strong>: Thiamin is essential for converting food into usable energy for cells, supporting growth, development, and normal cellular function.<br/>● <strong>Nervous system:</strong> It helps nerves function properly, which supports mental clarity, focus, and stable mood during times of stress or heavy workload. </p><p><strong>Signs of low intake or status.</strong><br/>● Early or mild shortfall may show as fatigue, muscle weakness, or mental fog; more severe deficiency can lead to neurological or cardiovascular issues.<br/>● Though severe deficiency is rare in the U.S., it is clinically important to prevent;<br/>certain medical conditions or life situations can raise risk.<br/><strong>Why women may benefit from intentional B1 support</strong><br/>Women juggling demanding days, workouts, or hormonal shifts benefit from nutrients that keep energy smooth, nerves calm, and focus sharp—especially when diet or absorption varies. B1 is one of those foundational supports.</p>"
+          }
+        },
+        "ingredient_wn3h7T": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>B5 — Pantothenic Acid</p>",
+            "description": "<p>B5 supports energy use, healthy fat metabolism, and cellular resilience—useful for women who live full, active lives and want steady endurance and recovery.<br/><strong>Key role</strong><br/>Coenzyme A synthesis, energy and fat metabolism<br/><strong>Core points</strong><br/>● <strong>Core biochemical role:</strong> Pantothenic acid is required to make coenzyme A, a<br/>molecule central to producing and using energy from fats, carbs, and proteins—foundational for life and physical activity.<br/>● <strong>Broad metabolic support:</strong> Because CoA is involved in many anabolic and<br/>catabolic processes, B5 touches nearly every system that relies on efficient energy flow or tissue repair.<br/><strong>Signs of low intake or status</strong><br/>● Although overt deficiency is rare, very low intake or certain conditions could<br/>impair energy metabolism; intentional intake helps prevent gaps when lifestyle<br/>demands are high.<br/><strong>Why women may need mindful B5 support</strong><br/>Busy schedules, exercise, and intermittent eating patterns can all ramp up energy needs. B5 helps the body keep metabolic pathways running smoothly so fatigue or energy slumps are less likely.</p>"
+          }
+        },
+        "ingredient_cbeUgH": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>B6 — Pyridoxal‑5‑Phosphate (P‑5‑P)</p>",
+            "description": "<p>B6 supports mood, PMS comfort, nervous system balance, and healthy red blood cells—especially helpful for women navigating menstrual cycles, stress, or busy training schedules.<br/><strong>Key role<br/></strong>Neurotransmitter support, hormone‑related comfort, and general wellness.<br/><strong>Core points</strong><br/>● <strong>Neurotransmitter & mood support:</strong> B6 is involved in making neurotransmitters<br/>that influence mood, sleep, and calmness—especially relevant during hormonal fluctuations.<br/>●<strong> PMS evidence & relevance: </strong>Clinical data suggest B6 can help alleviate PMS<br/>symptoms such as moodiness, irritability, forgetfulness, bloating, and<br/>anxiety—supporting its role in women’s cycle comfort.<br/>● <strong>Healthy blood & general function: </strong>Supports biochemical pathways critical to overall wellness beyond mood alone.<br/><strong>Signs of low intake or status</strong><br/>● Severe deficiency is uncommon, but marginal low status can contribute to<br/>anemia, dermatitis or oral changes, depression or confusion, and weakened<br/>immunity—highlighting why adequate intake matters.<br/><strong>Why women may need intentional B6 support</strong><br/>Hormonal cycles, modern diets, and stress or training can create periods when mood, sleep, or energy feel fragile. Thoughtful B6 support is one of the most practical ways to keep comfort and balance steadier across the month and under pressure.</p>"
+          }
+        },
+        "ingredient_wJpqga": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>B7 — Biotin</p>",
+            "description": "<p>B7 supports healthy hair, skin, nails, cellular metabolism, and more especially relevant for women who want to feel strong, polished, and resilient day‑to‑day.<br/><strong>Key role</strong><br/>Fatty acid metabolism, gene regulation, and cellular health<br/><strong>Core points</strong><br/>● <strong>Cellular & gene support:</strong> Biotin participates in gene regulation, cell signaling, and metabolic processes; it helps make and use fatty acids, supporting healthy cells throughout the body.<br/>●<strong> Structural and cosmetic health: </strong>Because biotin contributes to cellular and protein systems, it’s often valued for hair, skin, and nails—areas women<br/>commonly care about for confidence and well‑being.<br/><strong>Signs of low intake or status</strong><br/>● Severe deficiency is rare but can cause thinning hair progressing to loss, scaly rashes around body openings, neurological symptoms, and other systemic issues—underscoring why stable intake matters.<br/><strong>Why women may benefit from mindful biotin support</strong><br/>Diet shifts, stress, or certain health conditions can influence biotin status. Modest, consistent support helps cell and tissue health stay strong, so hair, skin, and nails feel more resilient, and the body stays well‑balanced.</p>"
+          }
+        },
+        "ingredient_kaMwP9": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>B9 — Methylfolate (Active Folate)</p>",
+            "description": "<p>B6 supports mood, PMS comfort, nervous system balance, and healthy red blood cells—especially helpful for women navigating. B9 supports healthy cell growth, mood, and reproductive health—especially critical for women planning pregnancy or navigating menstrual and hormonal cycles.<br/><strong>Key role</strong><br/>DNA synthesis, cell growth, red blood cell formation, and reproductive health<br/><strong>Core points</strong><br/>● <strong>Central to cell production:</strong> Folate is essential for DNA synthesis, red blood cell formation, and normal cell division—fundamental during growth, recovery, and pregnancy.<br/>●<strong> Reproductive importance:</strong> Insufficient folate increases risk of neural tube<br/>defects in infants and is linked to pregnancy complications; carefully supporting folate status is a well‑established priority for women of childbearing potential.<br/>● <strong>Symptoms of low intake:</strong> Deficiency can cause weakness, fatigue, difficulty<br/>concentrating, irritability, headache, palpitations, shortness of breath, plus oral or skin changes—signals that folate status needs attention.<br/><strong>Why methylfolate</strong><br/>Methylfolate is an active, ready‑to‑use form of folate that may be advantageous for individuals who have difficulty converting folic acid to its active form—helping ensure support is immediate and effective. It keeps cell growth, mood, and reproductive support firmly in place.<br/><strong>Why women need intentional folate support</strong><br/>Modern diets, genetic differences, and pregnancy demands can reduce folate<br/>availability. Thoughtful inclusion supports energy, focus, and true reproductive safety—far beyond simply filling a gap in a multivitamin. menstrual cycles, stress, or busy training schedules.<br/></p>"
+          }
+        },
+        "ingredient_7JmdaM": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Vitamin C</p>",
+            "description": "<p>Vitamin C supports immune resilience, antioxidant protection, and collagen<br/>formation—helpful for women under stress, training, or seasonal challenges.<br/><strong>Key role</strong><br/>Immune support, antioxidants, and connective tissue health<br/><strong>Core points</strong><br/>● <strong>Immune and antioxidant:</strong> Regular intake of vitamin C can shorten duration of colds and lower incidence in people under extreme stress or with marginal<br/>status, offering practical protection when seasons or training cycles are harsh.<br/>● <strong>Collagen and skin support: </strong>Vitamin C is important for collagen synthesis,<br/>supporting skin, blood vessels, and connective tissues—key for recovery,<br/>appearance, and structural health.<br/>● <strong>Diet & food sources: </strong>Rich in fruits and vegetables such as citrus, peppers,<br/>berries, and cruciferous vegetables—easy to include daily.<br/><strong>Signs of low intake</strong><br/>● Higher susceptibility to infections or slower recovery from stress or exercise; low intake is often related to diets low in fresh produce.<br/><strong>Why women may need intentional C support</strong><br/>Busy lifestyles, travel, training, or seasonal changes can lower intake or increase demand. Consistent vitamin C helps women feel protected, resilient, and vibrant—especially when life is intense.</p>"
+          }
+        },
+        "ingredient_gxaktr": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Vitamin D3</p>",
+            "description": "<p>D3 supports bone strength, immune function, and overall energy—especially important for women with limited sun exposure, during pregnancy, or later in life.<br/><strong>Key role</strong><br/>Bone health, immune regulation, and metabolic support<br/><strong>Core points</strong><br/>● <strong>Status indicator:</strong> Serum 25‑hydroxyvitamin D is the main measure of vitamin D status; levels below certain thresholds increase risk of insufficiency.<br/>● <strong>Bone & calcium support:</strong> Vitamin D is essential for calcium metabolism and<br/>bone strength; adequate status helps protect skeletal integrity across life stages.<br/>● <strong>Immune and overall wellness: </strong>Acts beyond bones, supporting immune function and general health, especially when sunlight is limited or lifestyle keeps women indoors.<br/><strong>Signs of low intake or status</strong><br/>● Low vitamin D status is linked to higher risk of bone weakness, fatigue, and lower overall resilience, particularly in climates or seasons with little sun.<br/><strong>Why women may need intentional D3 support</strong><br/>Smaller sun exposure, darker skin, sunscreen use, and indoor lifestyles can reduce D3 production—plus pregnancy or later life stages increase importance. Thoughtful D3 intake helps maintain strength, immunity, and steady energy year‑round.</p>"
+          }
+        },
+        "ingredient_qNgD7Q": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Vitamin K2</p>",
+            "description": "<p>K2 supports bone health and healthy blood clotting—key systems for women who care about long‑term strength, recovery, and graceful aging.<br/><strong>Key role</strong><br/>Bone mineralization and healthy coagulation pathways<br/><strong>Core points</strong><br/>● <strong>Bone health connection:</strong> Vitamin K is required for activating osteocalcin, a<br/>protein involved in bone mineralization; deficiency can reduce bone strength and contribute to osteoporosis risk over time.<br/>● <strong>Blood health balance:</strong> Helps maintain normal blood clotting when needed,<br/>supporting recovery from injury and overall vascular health.<br/>● <strong>Complement to D3 and calcium: </strong>Works synergistically with D3 and calcium to ensure that minerals are properly used in bone, not misplaced in soft tissues.<br/><strong>Signs of low intake<br/></strong>● Severe deficiency is rare, but low or inadequate K status can disrupt bone<br/>mineralization and raise long‑term risk of weak bones; it can also impair optimal<br/>clotting function when challenged.<br/><strong>Why women may need intentional K2 support</strong><br/>Women seeking strong bones, especially during or after pregnancy, perimenopause, and menopause, benefit from nutrients that guide calcium to the right place. K2 is an elegant, supportive nutrient that helps maintain structural and vascular health over decades.</p>"
+          }
+        },
+        "ingredient_a7GDe9": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Coconut Water Powder</p>",
+            "description": "<p>Coconut water supports natural hydration and electrolyte balance—especially helpful for women during exercise, travel, or warmer climates.<br/><strong>Key role:</strong><br/><strong>hydration, electrolytes, and cellular fluid balance</strong><br/><strong>Core points<br/>Natural electrolyte support</strong><br/>Coconut water naturally contains potassium, sodium, and other electrolytes that help replenish<br/>fluids lost through sweat. These minerals support hydration at the cellular level, making coconut water a gentle, food-based hydration source.<br/><strong>Hydration without heaviness</strong><br/>Unlike sugary sports drinks, coconut water provides hydration support without excessive sweetness or artificial ingredients—making it easier on digestion and suitable for daily use.<br/><strong>Why women may benefit</strong><br/>Women often experience fluid shifts due to hormonal cycles, activity, or travel. Coconut water offers a natural, well-tolerated way to support hydration when the body needs a little extra support.<br/>● NIH Office of Dietary Supplements — Electrolytes & Potassium<br/>● Kalman DS et al. Comparison of coconut water and carbohydrate-electrolyte sports drinks. J Int Soc Sports Nutr.</p>"
+          }
+        },
+        "ingredient_hGak3X": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Myo-Inositol & D-Chiro-Inositol</p>",
+            "description": "<p>Myo-inositol and D-chiro-inositol support insulin signaling, hormonal balance, and ovarian function—making them especially relevant for women’s metabolic and reproductive health.<br/><strong>Key role:</strong><br/><strong>insulin sensitivity, hormonal signaling, and ovarian support</strong><br/><strong>Core points</strong><br/><strong>Insulin & metabolic suppor</strong>t<br/>Inositols act as secondary messengers in insulin signaling pathways. Adequate levels help cells respond more effectively to insulin, supporting balanced blood sugar and steady energy.<br/><strong>Hormonal & cycle support</strong><br/>Myo-inositol plays a key role in ovarian function and follicle signaling, while D-chiro-inositol supports glucose metabolism. Together, they help support hormonal balance—particularly<br/>relevant for women with irregular cycles or PCOS-related symptoms.<br/><strong>Why the combination matters</strong><br/>Using both forms in a thoughtful ratio reflects how the body naturally uses inositols, supporting metabolic and reproductive pathways without overstimulation.<br/><strong>Why women may benefit</strong><br/>Hormonal transitions, insulin resistance, or cycle irregularity can affect energy, mood, and fertility. Inositols offer targeted, research-backed support for these interconnected systems.<br/>● Unfer V et al. Inositols in insulin signaling and ovarian function. Int J Endocrin<br/>● Dinicola S et al. Myo-inositol and D-chiro-inositol in PCOS. Gynecol Endocrinol.<br/>●https://pmc.ncbi.nlm.nih.gov/articles/PMC5655679/#:~:text=A%20slight%20trend%20toward%20 a,PCOS%2C%20concomitantly%20reducing%20their%20hyperandrogenism<br/>● Inositol for Polycystic Ovary Syndrome: A Systematic Review and Meta-analysis to Inform the 2023 Update of the International Evidence-based PCOS Guidelines.</p>"
+          }
+        },
+        "ingredient_N4UbUy": {
+          "type": "ingredient",
+          "settings": {
+            "title": "<p>Bamboo Silica</p>",
+            "description": "<p>Bamboo silica supports connective tissue, skin, hair, and bone health—helping women maintain strength and resilience from the inside out.<br/><strong>Key role:<br/>collagen support, structural integrity, and mineral balance<br/>Core points</strong><br/><strong>Collagen & connective tissue support</strong><br/>Silica plays a role in collagen synthesis and connective tissue structure, supporting skin elasticity, joint comfort, and tissue strength.<br/><strong>Bone & mineral metabolism</strong><br/>Silica supports bone mineralization and works alongside calcium and magnesium to help maintain skeletal strength over time.<br/><strong>Why bamboo silica</strong><br/>Bamboo is one of the richest natural sources of bioavailable silica, offering a plant-based way to support structural health.<br/><strong>Why women may benefit</strong><br/>As collagen production naturally declines with age, silica helps support skin, hair, nails, joints, and bones—especially during midlife transitions.<br/>Jugdaohsingh R. Silicon and bone health. J Nutr Health Aging.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "ingredient_Gt4QEA",
+        "ingredient_a9egEp",
+        "ingredient_wGdehr",
+        "ingredient_LtpJJ4",
+        "ingredient_q4gTwy",
+        "ingredient_rEakny",
+        "ingredient_afEr49",
+        "ingredient_7EbGcT",
+        "ingredient_9brjxH",
+        "ingredient_HyHTNi",
+        "ingredient_W7PjNi",
+        "ingredient_6zAanm",
+        "ingredient_CWmLN3",
+        "ingredient_QNN6HD",
+        "ingredient_wn3h7T",
+        "ingredient_cbeUgH",
+        "ingredient_wJpqga",
+        "ingredient_kaMwP9",
+        "ingredient_7JmdaM",
+        "ingredient_gxaktr",
+        "ingredient_qNgD7Q",
+        "ingredient_a7GDe9",
+        "ingredient_hGak3X",
+        "ingredient_N4UbUy"
+      ],
+      "name": "Ingredient Deep Dive",
+      "settings": {
+        "heading": "Ingredient Breakdown"
+      }
+    },
+    "image_with_text_q6FE3e": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_xymRLj": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Silent Gap",
+            "heading_size": "h1"
+          }
+        },
+        "text_ryn67b": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Studies show that over 70% of women are deficient in at least one key micronutrient essential for hydration and energy. We've targeted the three most critical gaps.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_tpNVBm": {
+          "type": "button",
+          "settings": {
+            "button_label": "Try Angeldust Today",
+            "button_link": "#",
+            "button_style_secondary": false
+          }
+        },
+        "overlay_text_YFxM7a": {
+          "type": "overlay_text",
+          "settings": {
+            "text": "<h4>1 Iron & Ferritin</h4><p>Essential for oxygen transport and fighting menstrual-related fatigue.</p>"
+          }
+        },
+        "overlay_text_FwkdVY": {
+          "type": "overlay_text",
+          "settings": {
+            "text": "<h4>2 Magnesium Citrate</h4><p>Critical for over 300 biochemical reactions and muscle relaxation.</p>"
+          }
+        },
+        "overlay_text_rwi67X": {
+          "type": "overlay_text",
+          "settings": {
+            "text": "<h4>3 Active Folate</h4><p>Crucial for cellular repair and reproductive system support.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_xymRLj",
+        "text_ryn67b",
+        "button_tpNVBm",
+        "overlay_text_YFxM7a",
+        "overlay_text_FwkdVY",
+        "overlay_text_rwi67X"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "custom-class": "cst-silent-sec",
+        "image": "shopify://shop_images/image.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_GQ7YxT": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_pwEEBn": {
+          "type": "heading",
+          "settings": {
+            "heading": "Still have questions?",
+            "heading_size": "h1"
+          }
+        },
+        "text_MfhJcq": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our team of clinical experts is here to help you find the right routine for your goals.</p>"
+          }
+        },
+        "button_Ufd8YR": {
+          "type": "button",
+          "settings": {
+            "button_label": "Email Support →",
+            "button_link": "#",
+            "button_style_secondary": false,
+            "button_label_2": "Live Chat →",
+            "button_link_2": "#",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_pwEEBn",
+        "text_MfhJcq",
+        "button_Ufd8YR"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "custom-class": "cst-que-sec",
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "custom_featured_blog_wNf7EL": {
+      "type": "custom-featured-blog",
+      "blocks": {
+        "article_amfiiA": {
+          "type": "article",
+          "settings": {
+            "article": "clinic/clinical-expertise",
+            "button_label": "Read more →",
+            "button_link": "#"
+          }
+        },
+        "article_9VjCfk": {
+          "type": "article",
+          "settings": {
+            "article": "clinic/pure-formulation",
+            "button_label": "Read more →",
+            "button_link": "#"
+          }
+        }
+      },
+      "block_order": [
+        "article_amfiiA",
+        "article_9VjCfk"
+      ],
+      "name": "Custom Featured Blog",
+      "settings": {
+        "blog": "",
+        "post_limit": 2,
+        "heading": "Why Hydration Matters:\nThe Clinical Perspective",
+        "subtext": "<p>In the operating room, we saw firsthand how women's physiological needs are often secondary in medical formulation. We focused on clean, effective electrolytes that work at a cellular level, specifically tailored for the female hormonal profile.</p>",
+        "heading_size": "h1",
+        "columns_desktop": 2,
+        "show_view_all": true,
+        "show_image": true,
+        "show_date": true,
+        "show_author": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "custom_css_class": "cst-hydrat-sec"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_aqiJ6B",
+    "multicolumn_mQRagV",
+    "absorption_gap_dhwTLL",
+    "multicolumn_mLFxKg",
+    "ingredient_scroll_section_hCTiV7",
+    "image_with_text_q6FE3e",
+    "rich_text_GQ7YxT",
+    "custom_featured_blog_wNf7EL"
+  ]
+}

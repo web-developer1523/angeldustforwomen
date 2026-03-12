@@ -1,0 +1,181 @@
+{% style %}
+.tabbed-products {
+  max-width: 1100px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.tab-btn {
+  padding: 12px 26px;
+  border-radius: 30px;
+  border: 1px solid #cfcfcf;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.tab-btn.active {
+  background: #e48c6a;
+  color: #fff;
+  border-color: #e48c6a;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  width: 260px;
+  padding: 20px;
+  border: 2px solid #eee;
+  border-radius: 14px;
+  transition: border 0.25s ease;
+}
+
+.product-card.active {
+  border-color: #e48c6a;
+}
+
+.product-card img {
+  max-width: 100%;
+  margin-bottom: 14px;
+}
+
+.product-title {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.add-to-cart-btn {
+  width: 320px;
+  max-width: 100%;
+  padding: 14px;
+  background: #000;
+  color: #fff;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+{% endstyle %}
+
+{% assign collection = collections[section.settings.collection] %}
+
+{% if collection and collection.products.size > 0 %}
+<div class="tabbed-products">
+    <div class="tab-header">
+        <h2 class="heading">{{ section.settings.heading }}</h2>
+        <div class="section-text">{{ section.settings.text }}</div>
+    </div>
+  <!-- Tabs -->
+  <div class="tabs">
+    {% for product in collection.products %}
+      <button
+        class="tab-btn {% if forloop.first %}active{% endif %}"
+        data-index="{{ forloop.index0 }}"
+        data-variant-id="{{ product.variants.first.id }}"
+      >
+      {% if product.metafields.custom.tab_label.value != blank %}
+        {{ product.metafields.custom.tab_label.value }}
+      {% else %}
+        {{ product.title }}
+        {% endif %} 
+      </button>
+    {% endfor %}
+  </div>
+
+  <!-- Product Cards -->
+  <div class="products">
+    {% for product in collection.products %}
+      <div
+        class="product-card {% if forloop.first %}active{% endif %}"
+        data-index="{{ forloop.index0 }}"
+      >
+        <img src="{{ product.featured_image | img_url: '500x' }}" alt="{{ product.title }}">
+        <div class="product-title">{{ product.title }}</div>
+        <div>{{ product.metafields.custom.short_description | metafield_tag}}</div>
+        <div class="price">{{ product.price | money }}</div>
+        <span class="subs-txt">Subscribe and save 20% + free shipping</span>
+      </div>
+    {% endfor %}
+  </div>
+
+  <!-- Single Add to Cart -->
+  <form method="post" action="/cart/add">
+    <input
+      type="hidden"
+      name="id"
+      id="active-variant-id"
+      value="{{ collection.products.first.variants.first.id }}"
+    >
+    <button type="submit" class="add-to-cart-btn">
+      Add to Cart
+    </button>
+  </form>
+
+</div>
+{% endif %}
+
+<script>
+  const tabs = document.querySelectorAll('.tab-btn');
+  const cards = document.querySelectorAll('.product-card');
+  const variantInput = document.getElementById('active-variant-id');
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const index = tab.dataset.index;
+      const variantId = tab.dataset.variantId;
+
+      tabs.forEach(t => t.classList.remove('active'));
+      cards.forEach(c => c.classList.remove('active'));
+
+      tab.classList.add('active');
+      cards[index].classList.add('active');
+      variantInput.value = variantId;
+    });
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Collection Products",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text"
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Select collection"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Collection Products"
+    }
+  ]
+}
+{% endschema %}

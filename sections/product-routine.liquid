@@ -1,0 +1,309 @@
+<section class="routine-section">
+  <div class="routine-container">
+    {% if section.settings.heading != blank %}
+      <h2 class="routine-heading">
+        {{ section.settings.heading }}
+      </h2>
+    {% endif %}
+
+    <div class="routine-grid">
+      {% for block in section.blocks %}
+        {% assign product = block.settings.product %}
+        {% if product %}
+          <div class="routine-card" {{ block.shopify_attributes }}>
+            <div class="routine-image">
+              <a href="{{ product.url }}">
+                <img
+                  src="{{ product.featured_image | image_url: width: 600 }}"
+                  alt="{{ product.title | escape }}"
+                  loading="lazy"
+                >
+              </a>
+            </div>
+
+            <div class="routine-content">
+              {% if product.metafields.custom.reviews_rating %}
+                <div class="routine-rating">
+                  <img src="https://cdn.shopify.com/s/files/1/0622/4746/9122/files/Star.png?v=1769064912"> {{ product.metafields.custom.reviews_rating }}
+                  {% if product.metafields.custom.reviews_count %}
+                    <span>({{ product.metafields.custom.reviews_count }} reviews)</span>
+                  {% endif %}
+                </div>
+              {% endif %}
+
+              <h3 class="routine-title">
+                {{ product.title }}
+              </h3>
+
+              {% if product.description != blank %}
+                <div class="routine-description">
+                  {{ product.description }}
+                </div>
+              {% endif %}
+
+              <div class="price-container">
+              <div class="routine-price">
+                {{ product.price | money }}
+              </div>
+              <span>Subscribe and save 20% + free shipping</span>
+              </div>
+
+              <a href="{{ product.url }}" class="routine-button">
+                Preorder
+              </a>
+            </div>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+
+    {% if section.settings.cta_text != blank %}
+      <div class="routine-footer">
+        <a href="{{ section.settings.cta_link }}" class="routine-footer-button">
+          {{ section.settings.cta_text }}
+        </a>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+<style>
+.routine-section {
+  background: #0b6f73;
+  padding: 80px 20px;
+}
+
+.routine-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.routine-heading {
+  text-align: center;
+  color: #ffffff;
+  font-size: 36px;
+  margin-bottom: 50px;
+}
+
+.routine-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.routine-card {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.routine-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.routine-content {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.routine-rating {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.routine-rating span {
+  color: #666;
+}
+
+.routine-title {
+    font-size: 22px;
+    margin-bottom: 0;
+    margin-top: -5px;
+    color: #000;
+}
+
+.routine-description {
+    font-size: 14px;
+    color: #000;
+    margin-bottom: 0;
+    margin-top: -5px;
+}
+
+.routine-price {
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 24px;
+    color: #1F2937!important;
+    letter-spacing: 1.5px;
+}
+.price-container span {
+    font-size: 16px;
+    color: #006D75;
+    letter-spacing: 1.5px;
+    line-height: 24px;
+}
+
+.routine-button {
+  text-align: center;
+  padding: 12px;
+  background: #0b6f73;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.routine-footer {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.routine-footer-button,
+.button.button--primary {
+    padding: 14px 40px;
+    background: linear-gradient(90deg, #0b6f73, #e6c6b8);
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: #00000040 0 0 3px;
+    transition: all 0.3s ease;
+        font-size: 20px;
+    letter-spacing: 1.8px;
+    line-height: 18px;
+}
+.routine-footer-button:hover,.button.button--primary:hover {
+    background: #0b6f73;
+    color: #fff;
+    box-shadow: #00000060 0 2px 5px;
+    transform: translateY(-4px);
+}
+.routine-footer-button::before,
+.routine-footer-button::after,
+.button.button--primary::before,
+.button.button--primary::after {
+    content: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+.routine-section .routine-heading {
+    text-align: center;
+    color: #ffffff;
+    font-size: 42px;
+    margin-bottom: 60px;
+    margin-top: 0;
+}
+.price-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 70px;
+    padding-bottom: 15px;
+}
+.routine-description p:last-child {
+    margin-top: 0 !important;
+    border-bottom: 1px solid #00000036;
+    padding-bottom: 10px;
+    color: #0000009e;
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 1.05px;
+    margin-bottom: 10px;
+}
+.routine-description p:first-child {
+    margin-bottom: 8px;
+    color: #000;
+}
+@media (max-width: 767px) {
+  .routine-grid {
+    grid-template-columns: 1fr; /* single card per row */
+  }
+  .routine-section {
+    padding: 50px 20px;
+}
+.routine-section .routine-heading {
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+}
+@media (max-width: 480px) {
+  .price-container span {
+    font-size: 14px;
+    line-height: 20px;
+}
+.routine-price {
+    font-size: 20px;
+    line-height: 22px;
+}
+.price-container {
+    gap: 50px;
+}
+.routine-section .routine-heading {
+    font-size: 30px;
+    margin-bottom: 32px;
+}
+}
+@media (max-width: 375px){
+.price-container {
+    gap: 25px;
+}
+.routine-footer-button, .button.button--primary {
+    font-size: 18px;
+}
+}
+
+</style>
+{% schema %}
+{
+  "name": "Product Routine",
+  "settings": [
+    {
+      "type": "text",
+      "id": "custom-class",
+      "label": "custom class",
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Find Your Perfect Routine"
+    },
+    {
+      "type": "text",
+      "id": "cta_text",
+      "label": "Bottom Button Text",
+      "default": "Shop All Products"
+    },
+    {
+      "type": "url",
+      "id": "cta_link",
+      "label": "Bottom Button Link"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "product",
+      "name": "Product Card",
+      "settings": [
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Select Product"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 4,
+  "presets": [
+    {
+      "name": "Product Routine"
+    }
+  ]
+}
+{% endschema %}

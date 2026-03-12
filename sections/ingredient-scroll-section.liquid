@@ -1,0 +1,187 @@
+<section class="ingredient-deep-dive">
+  <div class="page-width">
+    <h2 class="section-title">{{ section.settings.heading }}</h2>
+
+    <div class="ingredient-scroll">
+      {% for block in section.blocks %}
+        <div 
+          class="ingredient-item" 
+          data-title="{{ block.settings.title }}"
+          data-description="{{ block.settings.description }}"
+        >
+          {{ block.settings.title }}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Popup Modal -->
+<div class="ingredient-modal" id="ingredientModal">
+  <div class="modal-overlay"></div>
+  <div class="modal-content">
+    <button class="modal-close">&times;</button>
+    <h3 id="modalTitle"></h3>
+    <p id="modalDescription"></p>
+  </div>
+</div>
+
+<style>
+.ingredient-deep-dive {
+    padding: 60px 0;
+    background: #f7fbf5;
+}
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 40px;
+    font-family: WarblerDeck-Regular,sans-serif;
+}
+
+.ingredient-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding-bottom: 10px;
+  scroll-behavior: smooth;
+}
+
+.ingredient-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.ingredient-scroll::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+.ingredient-item {
+  flex: 0 0 auto;
+  padding: 15px 25px;
+  border: 1px solid #eee;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 700;
+  color: black;
+  white-space: nowrap;
+  transition: 0.3s ease;
+}
+
+.ingredient-item:hover {
+  background: #1b7f84;
+  color: #fff;
+}
+
+/* Modal */
+.ingredient-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+}
+
+.ingredient-modal.active {
+  display: block;
+}
+
+.modal-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  position: relative;
+  background: #fff;
+  width: 90%;
+  max-width: 900px;
+  max-height: 85vh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 5% auto;
+  padding: 30px;
+  border-radius: 10px;
+  z-index: 2;
+  animation: fadeIn 0.3s ease;
+}
+
+.modal-close {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  border: none;
+  background: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const items = document.querySelectorAll(".ingredient-item");
+  const modal = document.getElementById("ingredientModal");
+  const modalTitle = document.getElementById("modalTitle");
+  const modalDescription = document.getElementById("modalDescription");
+  const closeBtn = document.querySelector(".modal-close");
+  const overlay = document.querySelector(".modal-overlay");
+
+  items.forEach(item => {
+    item.addEventListener("click", function () {
+      modalTitle.innerHTML = this.dataset.title;
+      modalDescription.innerHTML = this.dataset.description;
+      modal.classList.add("active");
+    });
+  });
+
+  function closeModal() {
+    modal.classList.remove("active");
+  }
+
+  closeBtn.addEventListener("click", closeModal);
+  overlay.addEventListener("click", closeModal);
+});
+</script>
+
+{% schema %}
+{
+  "name": "Ingredient Deep Dive",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Section Heading",
+      "default": "Ingredient Deep Dive"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "ingredient",
+      "name": "Ingredient",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "title",
+          "label": "Ingredient Name"
+        },
+        {
+          "type": "richtext",
+          "id": "description",
+          "label": "Ingredient Description"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 30,
+  "presets": [
+    {
+      "name": "Ingredient Deep Dive",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}

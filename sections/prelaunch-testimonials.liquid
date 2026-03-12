@@ -1,0 +1,222 @@
+<section class="prelaunch-testimonials">
+  <div class="container">
+    <header class="section-header">
+      <div>{{ section.settings.heading }}</div>
+      <p>{{ section.settings.subheading }}</p>
+    </header>
+
+    <div class="testimonials-grid">
+      {% for block in section.blocks %}
+        <div class="testimonial-card" {{ block.shopify_attributes }}>
+          <div class="testimonial-header">
+            {% if block.settings.avatar != blank %}
+              <img
+                src="{{ block.settings.avatar | image_url: width: 120 }}"
+                alt="{{ block.settings.name }}"
+                class="avatar"
+                loading="lazy"
+              >
+            {% endif %}
+
+            <div class="meta">
+              <strong>{{ block.settings.name }}</strong>
+              <span>{{ block.settings.title }}</span>
+            </div>
+          </div>
+
+          <div class="stars">
+            {% for i in (1..5) %}
+              ★
+            {% endfor %}
+          </div>
+
+          <blockquote>
+            “{{ block.settings.quote }}”
+          </blockquote>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<style>
+  
+.prelaunch-testimonials {
+  padding: 80px 20px;
+}
+
+.prelaunch-testimonials .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.prelaunch-testimonials .section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-header h2 {
+    color: #006D75;
+    font-size: 52px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    margin-top: 0;
+    letter-spacing: -0.5px;
+    line-height: 48px;
+}
+
+.section-header p {
+    color: #4B5563;
+    font-size: 18px;
+    letter-spacing: -0.5px;
+    line-height: 28px;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.testimonial-card {
+    background: #ECF7F9;
+    border-radius: 16px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.testimonial-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.meta strong {
+  display: block;
+  font-size: 16px;
+  color: #0f2a2a;
+}
+
+.meta span {
+  font-size: 14px;
+  color: #5f7f7f;
+}
+
+.stars {
+  color: #f4c430;
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+blockquote {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    letter-spacing: -0.5px;
+    color: #374151;
+    border-left: 0;
+    padding-left: 0;
+}
+@media screen and (max-width: 991px){
+.section-header h2 {
+    font-size: 42px;
+    line-height: 44px;
+}
+.prelaunch-testimonials {
+    padding: 60px 20px;
+}
+}
+@media screen and (max-width: 767px){}
+
+@media screen and (max-width: 575px){
+.section-header h2 {
+    font-size: 36px;
+    line-height: 40px;
+}
+.prelaunch-testimonials .section-header {
+    margin-bottom: 50px;
+}
+.prelaunch-testimonials {
+    padding: 50px 15px;
+}
+}
+@media screen and (max-width: 480px){
+.section-header h2 {
+    font-size: 32px;
+    line-height: 40px;
+}
+.prelaunch-testimonials .section-header {
+    margin-bottom: 40px;
+}
+}
+</style>
+
+{% schema %}
+{
+  "name": "Pre-launch Testimonials",
+  "settings": [
+    {
+      "type": "richtext",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Practitioners, Professionals, and Women Like You"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "testimonial",
+      "name": "Testimonial",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "avatar",
+          "label": "Avatar"
+        },
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Name",
+          "default": "Jane Doe"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Profession"
+        },
+        {
+          "type": "textarea",
+          "id": "quote",
+          "label": "Quote",
+          "default": "This product made a noticeable difference."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Pre-launch Testimonials",
+      "blocks": [
+        { "type": "testimonial" },
+        { "type": "testimonial" },
+        { "type": "testimonial" }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,303 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_rkUj6b": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_77Fb7a": {
+          "type": "heading",
+          "settings": {
+            "heading": "SUPPORT CENTER",
+            "heading_size": "h2"
+          }
+        },
+        "text_enk4A7": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "SUPPORT CENTER",
+            "text_style": "body"
+          }
+        },
+        "heading_wQNt44": {
+          "type": "heading",
+          "settings": {
+            "heading": "How can we help you?",
+            "heading_size": "h1"
+          }
+        },
+        "text_3z8qLx": {
+          "type": "text",
+          "settings": {
+            "text": "Find answers to common questions about our clinical formulations, sourcing standards, and your wellness journey.",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_77Fb7a",
+        "text_enk4A7",
+        "heading_wQNt44",
+        "text_3z8qLx"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "custom-class": "faq-banner",
+        "image": "shopify://shop_images/bnr_1.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "scheme-3",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "collapsible_content_rJk4hg": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_n7g7mM": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is Angel Dust safe?",
+            "icon": "none",
+            "row_content": "<p>Yes. Angel Dust formulas are made with carefully selected, science-backed ingredients and manufactured in facilities that follow strict quality and safety standards. Every product is formulated to be gentle, effective, and suitable for daily use when taken as directed.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_KAzAqG": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is Angel Dust safe during pregnancy or breastfeeding?",
+            "icon": "none",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_9jiaN8": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How often should I take Angel Dust?",
+            "icon": "none",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_CherzM": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Where do you source your ingredients?",
+            "icon": "none",
+            "row_content": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_n7g7mM",
+        "collapsible_row_KAzAqG",
+        "collapsible_row_9jiaN8",
+        "collapsible_row_CherzM"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "Product & Safety",
+        "heading_size": "h1",
+        "heading_alignment": "left",
+        "layout": "none",
+        "container_color_scheme": "scheme-f3e7a25d-0bf5-44ad-9b9b-1a99db8dbd83",
+        "color_scheme": "scheme-f3e7a25d-0bf5-44ad-9b9b-1a99db8dbd83",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_first",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_7WPriL": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_XqTHfF": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What flavors are available?",
+            "icon": "none",
+            "row_content": "<p>Angel Dust comes in carefully crafted flavors designed to be smooth and enjoyable—without artificial aftertastes. Available flavors may vary by product and are listed on each product page.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_NPqLPp": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do shippings and returns work?",
+            "icon": "none",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_8MxnXb": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What results can I expect?",
+            "icon": "none",
+            "row_content": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_XqTHfF",
+        "collapsible_row_NPqLPp",
+        "collapsible_row_8MxnXb"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "Usage & Flavors",
+        "heading_size": "h1",
+        "heading_alignment": "left",
+        "layout": "none",
+        "container_color_scheme": "scheme-f3e7a25d-0bf5-44ad-9b9b-1a99db8dbd83",
+        "color_scheme": "scheme-f3e7a25d-0bf5-44ad-9b9b-1a99db8dbd83",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_first",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_TXtbTU": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_apReay": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What is your shipping and return policy?",
+            "icon": "none",
+            "row_content": "<p>Angel Dust comes in carefully crafted flavors designed to be smooth and enjoyable—without artificial aftertastes. Available flavors may vary by product and are listed on each product page.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_dHJdiG": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What flavors are currently available?",
+            "icon": "none",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_Y7NE78": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "When can I expect to see results?",
+            "icon": "none",
+            "row_content": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_apReay",
+        "collapsible_row_dHJdiG",
+        "collapsible_row_Y7NE78"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "Orders & Logistics",
+        "heading_size": "h1",
+        "heading_alignment": "left",
+        "layout": "none",
+        "container_color_scheme": "scheme-f3e7a25d-0bf5-44ad-9b9b-1a99db8dbd83",
+        "color_scheme": "scheme-f3e7a25d-0bf5-44ad-9b9b-1a99db8dbd83",
+        "open_first_collapsible_row": true,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_first",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_tpwArB": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_zUfcnJ": {
+          "type": "heading",
+          "settings": {
+            "heading": "Still have questions?",
+            "heading_size": "h1"
+          }
+        },
+        "text_kqpGfe": {
+          "type": "text",
+          "settings": {
+            "text": "Our team is here to help!",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_zUfcnJ",
+        "text_kqpGfe"
+      ],
+      "disabled": true,
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "custom-class": "cst-email-support",
+        "image": "shopify://shop_images/Background_1.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "contact_form_j3M8YD": {
+      "type": "contact-form",
+      "name": "t:sections.contact-form.presets.name",
+      "settings": {
+        "custom-class": "cst-contact-form",
+        "heading": "Still have questions?",
+        "text": "<p>Our team is here to help</p>",
+        "heading_size": "h1",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_rkUj6b",
+    "collapsible_content_rJk4hg",
+    "collapsible_content_7WPriL",
+    "collapsible_content_TXtbTU",
+    "image_banner_tpwArB",
+    "contact_form_j3M8YD"
+  ]
+}

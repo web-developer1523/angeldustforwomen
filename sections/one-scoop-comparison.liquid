@@ -1,0 +1,103 @@
+{% comment %}
+  Dynamic Comparison Section
+  Fully editable from Shopify Theme Editor
+{% endcomment %}
+
+<section class="one-scoop-section" style="background: {{ section.settings.bg_color }};">
+  <div class="container">
+    <h2 class="heading">{{ section.settings.heading }}</h2>
+    <p class="subheading">{{ section.settings.subheading }}</p>
+
+    <div class="content-grid">
+      <!-- Left Card -->
+      <div class="product-card" style="background: linear-gradient(180deg, {{ section.settings.card_grad_start }}, {{ section.settings.card_grad_end }});">
+        {% if section.settings.logo != blank %}
+          <img class="logo" src="{{ section.settings.logo | img_url: 'master' }}" alt="Logo">
+        {% endif %}
+
+        <ul class="features">
+          {% for block in section.blocks %}
+            {% if block.type == 'feature' %}
+              <li><span>✓</span> {{ block.settings.text }}</li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+
+        <p>Just <strong><i>ONE</i></strong> product. Once a day.</p>
+        {% if section.settings.product_image != blank %}
+          <img class="product" src="{{ section.settings.product_image | img_url: 'master' }}" alt="Product">
+        {% endif %}
+      </div>
+
+      <!-- Right Content -->
+      <div class="comparison">
+        <h3>{{ section.settings.right_heading }}</h3>
+        <ul class="pricing">
+          {% for block in section.blocks %}
+            {% if block.type == 'price' %}
+              <li>{{ block.settings.label }} – {{ block.settings.price }}</li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+
+        <p class="total">{{ section.settings.traditional_total }}</p>
+
+        <div class="highlight">
+          <span>{{ section.settings.product_name }}</span>
+          <strong>{{ section.settings.product_price }}</strong>
+        </div>
+
+        <div class="savings">{{ section.settings.savings_text }}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.one-scoop-section { padding: 60px 20px; font-family: inherit; }
+.one-scoop-section .container { max-width: 1100px; margin: auto; }
+.one-scoop-section .heading { text-align: center; font-size: 42px; margin-bottom: 10px; }
+.one-scoop-section .subheading { text-align: center; max-width: 700px; margin: auto; margin-bottom: 50px; }
+.one-scoop-section .content-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.one-scoop-section .product-card { color: #fff; padding: 30px; border-radius: 16px; text-align: center; }
+.one-scoop-section .product-card .logo { max-width: 180px; margin-bottom: 20px; }
+.one-scoop-section .features { list-style: none; padding: 0; margin: 20px 0; text-align: left; }
+.one-scoop-section .features li { margin-bottom: 8px; }
+.one-scoop-section .product { max-width: 220px; margin-top: 20px; }
+.one-scoop-section .comparison h3 { font-size: 24px; margin-bottom: 15px; }
+.one-scoop-section .pricing { list-style: none; padding: 0; margin-bottom: 20px; }
+.one-scoop-section .pricing li { margin-bottom: 6px; }
+.one-scoop-section .total { font-weight: bold; margin-bottom: 20px; }
+.one-scoop-section .highlight { background: #0d6b6f; color: #fff; padding: 15px; border-radius: 8px; display: flex; justify-content: space-between; }
+.one-scoop-section .savings { margin-top: 15px; color: #0d6b6f; font-weight: bold; }
+@media(max-width: 768px){ .content-grid { grid-template-columns: 1fr; } }
+</style>
+
+{% schema %}
+{
+  "name": "One Scoop Comparison",
+  "settings": [
+    { "type": "richtext", "id": "heading", "label": "Heading" },
+    { "type": "textarea", "id": "subheading", "label": "Subheading", "default": "Stop juggling bottles. One daily ritual." },
+    { "type": "image_picker", "id": "logo", "label": "Logo Image" },
+    { "type": "image_picker", "id": "product_image", "label": "Product Image" },
+    { "type": "text", "id": "right_heading", "label": "Right Heading", "default": "What you're replacing:" },
+    { "type": "richtext", "id": "traditional_total", "label": "Traditional Total" },
+    { "type": "text", "id": "product_name", "label": "Product Name", "default": "Angel Dust (All‑in‑One)" },
+    { "type": "text", "id": "product_price", "label": "Product Price", "default": "$59" },
+    { "type": "richtext", "id": "savings_text", "label": "Savings Text" },
+    { "type": "color", "id": "bg_color", "label": "Background Color", "default": "#ffffff" },
+    { "type": "color", "id": "card_grad_start", "label": "Card Gradient Start", "default": "#f7a08b" },
+    { "type": "color", "id": "card_grad_end", "label": "Card Gradient End", "default": "#e86b5a" }
+  ],
+  "blocks": [
+    { "type": "feature", "name": "Feature", "settings": [{ "type": "text", "id": "text", "label": "Feature Text" }] },
+    { "type": "price", "name": "Price Item", "settings": [
+        { "type": "text", "id": "label", "label": "Label" },
+        { "type": "text", "id": "price", "label": "Price" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "One Scoop Comparison" }]
+}
+{% endschema %}

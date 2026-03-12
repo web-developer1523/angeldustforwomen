@@ -1,0 +1,330 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "text_YW7XHB": {
+          "type": "text",
+          "settings": {
+            "text": "Hormone-Free Menopause Support",
+            "text_style": "body"
+          }
+        },
+        "rating_MmNpTC": {
+          "type": "rating",
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "subscriptions_app_block_hfAfc3": {
+          "type": "shopify://apps/subscriptions/blocks/app-block/a3bfe9ec-96f8-4508-a003-df608a36d2ad",
+          "settings": {
+            "color_text_body": "#121212",
+            "dividers_color": "#006d77",
+            "bacgkround_color": "#ffffff",
+            "border_thickness": 1,
+            "border_radius": 10,
+            "subscription_policy_url": "",
+            "product": "{{product}}"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "collapsible_tab_68Bbjq": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How to Use?",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "collapsible_tab_Hpg6wH": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Ingredients",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_YW7XHB",
+        "rating_MmNpTC",
+        "title",
+        "description",
+        "variant_picker",
+        "quantity_selector",
+        "subscriptions_app_block_hfAfc3",
+        "buy_buttons",
+        "collapsible_tab_68Bbjq",
+        "collapsible_tab_Hpg6wH"
+      ],
+      "settings": {
+        "custom-class": "cst-product-sec",
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-2",
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "mobile_thumbnails": "hide",
+        "media_position": "left",
+        "image_zoom": "none",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 12
+      }
+    },
+    "multicolumn_f6Jwii": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_tcW49G": {
+          "type": "column",
+          "settings": {
+            "title": "Balanced Electrolytes",
+            "text": "<p>A full-spectrum electrolyte blend including sodium, potassium, magnesium, and calcium—formulated to support efficient hydration, muscle function, and everyday performance.<br/><br/></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_F9dDMC": {
+          "type": "column",
+          "settings": {
+            "title": "Cellular Energy",
+            "text": "<p>B-vitamins, iron, choline, and electrolytes support natural cellular energy production—without caffeine, stimulants, or energy crashes.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_N8b8Cy": {
+          "type": "column",
+          "settings": {
+            "title": "Essential Micronutrients",
+            "text": "<p>A thoughtfully selected blend of essential vitamins and trace minerals, including zinc, magnesium, chromium, manganese, copper, and more, to support daily function and female physiology.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_ckcj9z": {
+          "type": "column",
+          "settings": {
+            "title": "Hormone-Focused Support",
+            "text": "<p>Myo-inositol and D-chiro-inositol (40:1), along with iodine, selenium, vitamin D3, and vitamin B6, help support metabolic signaling, thyroid function, and hormonal balance as part of a daily routine.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_tcW49G",
+        "column_F9dDMC",
+        "column_N8b8Cy",
+        "column_ckcj9z"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "custom-class": "cst-demand-sec",
+        "title": "Demand more from your supplements",
+        "decs": "<p>Unlike standard electrolytes that rely on high sugar to transport minerals, Angel Dust utilizes a proprietary osmotic complex that mimics the body's natural absorption pathways.</p>",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "one_scoop_comparison_AnEUhd": {
+      "type": "one-scoop-comparison",
+      "blocks": {
+        "feature_qhTKDA": {
+          "type": "feature",
+          "settings": {
+            "text": "Electrolytes & hydration"
+          }
+        },
+        "feature_BnBePc": {
+          "type": "feature",
+          "settings": {
+            "text": "Full spectrum minerals"
+          }
+        },
+        "feature_gJi39E": {
+          "type": "feature",
+          "settings": {
+            "text": "Hormone support complex"
+          }
+        },
+        "feature_fYMh6m": {
+          "type": "feature",
+          "settings": {
+            "text": "Vitamins"
+          }
+        },
+        "feature_NWgxrB": {
+          "type": "feature",
+          "settings": {
+            "text": "Gut & cellular support"
+          }
+        },
+        "feature_bWzkqa": {
+          "type": "feature",
+          "settings": {
+            "text": "Zero added sugar"
+          }
+        },
+        "feature_FQ4rhi": {
+          "type": "feature",
+          "disabled": true,
+          "settings": {
+            "text": "Eco-conscious packaging"
+          }
+        }
+      },
+      "block_order": [
+        "feature_qhTKDA",
+        "feature_BnBePc",
+        "feature_gJi39E",
+        "feature_fYMh6m",
+        "feature_NWgxrB",
+        "feature_bWzkqa",
+        "feature_FQ4rhi"
+      ],
+      "name": "One Scoop Comparison",
+      "settings": {
+        "heading": "<p>One Scoop. Replaces <br/>10–16 Daily Supplements</p>",
+        "subheading": "Stop juggling bottles. Angel Dust combines hydration, minerals, hormones & wellness into one daily ritual.",
+        "logo": "shopify://shop_images/angel_dust_assets-15-removebg-preview.png",
+        "product_image": "shopify://shop_images/compare-img_1__1_-removebg-preview.png",
+        "right_heading": "What you're replacing:",
+        "traditional_total": "<p>Electrolytes - $40<br/>Multivitamin + Trace Minerals - $35<br/>B-Complex - $20<br/>Bone & Joint Support - $30<br/>Hormonal & Metabolic Support - $40<br/>Iron & Cellular Nutrients - $20</p>",
+        "product_name": "Angel Dust (All‑in‑One)",
+        "product_price": "$59",
+        "savings_text": "<p>💰You save<strong> ~$126 every month</strong> <br/>💰Over <strong>$1,500 every year</strong></p>",
+        "bg_color": "#ffffff",
+        "card_grad_start": "#f7a08b",
+        "card_grad_end": "#e86b5a"
+      }
+    },
+    "customer_reviews_xgzYKe": {
+      "type": "customer-reviews",
+      "blocks": {
+        "review_cCfgfM": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra ornare.</p>",
+            "name": "Name Surname",
+            "meta": "Position, Company name"
+          }
+        },
+        "review_Dp9mXh": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra ornare.</p>",
+            "name": "Name Surname",
+            "meta": "Position, Company name"
+          }
+        },
+        "review_a3FYaE": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra ornare.</p>",
+            "name": "Name Surname",
+            "meta": "Position, Company name"
+          }
+        },
+        "review_Prctrq": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "review": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra ornare.</p>",
+            "name": "Name Surname",
+            "meta": "Position, Company name"
+          }
+        }
+      },
+      "block_order": [
+        "review_cCfgfM",
+        "review_Dp9mXh",
+        "review_a3FYaE",
+        "review_Prctrq"
+      ],
+      "name": "Customer Reviews Slider",
+      "settings": {
+        "heading": "What our customers are saying",
+        "subheading": "Real people, Real reviews.",
+        "bg_color": "#f6f6f4"
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "multicolumn_f6Jwii",
+    "one_scoop_comparison_AnEUhd",
+    "customer_reviews_xgzYKe",
+    "related-products"
+  ]
+}

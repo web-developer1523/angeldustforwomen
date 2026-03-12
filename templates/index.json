@@ -1,0 +1,495 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner_4bWqmr": {
+      "type": "image-banner",
+      "blocks": {
+        "text_Ae3gzE": {
+          "type": "text",
+          "settings": {
+            "text": "Premium Women's Hydration",
+            "text_style": "caption-with-letter-spacing"
+          }
+        },
+        "heading_MyqUpr": {
+          "type": "heading",
+          "settings": {
+            "heading": "Formulated for Her.",
+            "heading_size": "h1"
+          }
+        },
+        "heading_TVknzH": {
+          "type": "heading",
+          "settings": {
+            "heading": "Built for life.",
+            "heading_size": "h1"
+          }
+        },
+        "text_tdkFWY": {
+          "type": "text",
+          "settings": {
+            "text": "Clinically aligned hydration with essential micronutrients designed to support female physiology. No artificial flavors. No artificial sweeteners.",
+            "text_style": "body"
+          }
+        },
+        "buttons_8wchTn": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Shop Now",
+            "button_link_1": "shopify://collections/all",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "text_Ae3gzE",
+        "heading_MyqUpr",
+        "heading_TVknzH",
+        "text_tdkFWY",
+        "buttons_8wchTn"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "custom-class": "img-banner-home",
+        "image": "shopify://shop_images/Rectangle_3_2.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "left",
+        "show_text_box": true,
+        "color_scheme": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "multicolumn_FUyiQD": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_UbWRTi": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Group_1171274755_6ac6b438-33ab-4a51-900c-a519286df025.png",
+            "title": "Optimal Hydration",
+            "text": "<p>A complete  electrolyte profile designed to support efficient hydration at the cellular level.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_GyXRTt": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/heart-new.png",
+            "title": "Hormone Support",
+            "text": "<p>Key micronutrients that support energy, hormone balance, and sleep.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_tk6rxB": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/sparkle1.png",
+            "title": "Enhanced Absorption",
+            "text": "<p>Developed with highly bioavailable minerals to support optimal absorption and effectiveness.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_6Bcgmy": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/leaf_1.png",
+            "title": "Clean Formula",
+            "text": "<p>No artificial flavors or dyes. Made with natural flavors and real fruit juice powder.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_NRAky3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/shield1.png",
+            "title": "Science-backed",
+            "text": "<p>Grounded in nutritional science and formulated to address the most prevalent  micronutrient gaps in women.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_UbWRTi",
+        "column_GyXRTt",
+        "column_tk6rxB",
+        "column_6Bcgmy",
+        "column_NRAky3"
+      ],
+      "custom_css": [
+        ".cst-multicol-home .media--transparent.media--adapt {padding: 0 !important;}",
+        ".cst-multicol-home .media--transparent.media--adapt img {position: static !important; max-width: 120px; width: 60px; height: 60px; margin: 0 auto;}"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "custom-class": "cst-multicol-home",
+        "title": "Designed for Female Physiology",
+        "decs": "<p>Women’s bodies have unique nutritional needs. Angel Dust is thoughtfully formulated to address the most common micronutrient gaps in women, using bioavailable forms and clinically aligned doses—supporting hydration, balance, and daily performance.</p>",
+        "heading_size": "h2",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 5,
+        "column_alignment": "left",
+        "background_style": "none",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "product_routine_GYpb3j": {
+      "type": "product-routine",
+      "blocks": {
+        "product_tfQfPj": {
+          "type": "product",
+          "settings": {
+            "product": "30-serving-container"
+          }
+        },
+        "product_NAJRV4": {
+          "type": "product",
+          "settings": {
+            "product": "20-stick-pack"
+          }
+        }
+      },
+      "block_order": [
+        "product_tfQfPj",
+        "product_NAJRV4"
+      ],
+      "name": "Product Routine",
+      "settings": {
+        "custom-class": "",
+        "heading": "Find Your Perfect Routine",
+        "cta_text": "Shop All Products",
+        "cta_link": "shopify://collections/all"
+      }
+    },
+    "custom_multicolumn_gGTiTN": {
+      "type": "custom-multicolumn",
+      "blocks": {
+        "column_Kaz74j": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/div_1_5828fc45-6adb-4707-8bf2-ac8134f72075.png",
+            "title": "<p>Electrolytes</p>",
+            "text": "<ul><li>Sodium </li><li>Potassium </li><li>Magnesium</li><li>Calcium</li></ul>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_igEitm": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/div_2_215fb82a-8552-42ba-a29e-5fc13834b809.png",
+            "title": "<p>Vitamins</p>",
+            "text": "<ul><li>B Complex (B1, B5, B6, B7, B9, B12)</li><li>Vitamin C</li><li>Vitamin D3</li><li>Vitamin K2</li></ul>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_eHttKr": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/div_3_34cbb274-9f41-4333-a91e-2fd02a80762c.png",
+            "title": "<p>Micronutrients & <br/>Trace Minerals</p>",
+            "text": "<ul><li>Iron</li><li>Zinc</li><li>Iodide</li><li>Selenium</li></ul><p></p><ul><li>Chromium</li><li>Manganese</li><li>Copper</li><li>Boron</li></ul>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_khE4xB": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/sparkle1.png",
+            "title": "<p>Functional Hydration & Women’s Health</p>",
+            "text": "<ul><li>Choline</li><li>Myo-inositol</li><li>D-chiro-inositol</li><li>Coconut water powder</li></ul>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_Kaz74j",
+        "column_igEitm",
+        "column_eHttKr",
+        "column_khE4xB"
+      ],
+      "name": "custom multicolumn",
+      "settings": {
+        "custom-class": "cst-breakdown-sec",
+        "title": "Formula Breakdown",
+        "decs": "<p>Electrolytes, Vitamins, Micronutrients, and Trace Minerals Designed for Female Physiology</p>",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "button_label": "Learn More",
+        "button_link": "#",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "none",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "tab-label": "25 Micronutrients",
+        "tab-link": "",
+        "tab-label1": "No Artificial Flavors",
+        "tab-link1": "",
+        "tab-label2": "No Artificial Sugars",
+        "tab-link2": ""
+      }
+    },
+    "image_with_text_nTQtb7": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_PcntAB": {
+          "type": "heading",
+          "settings": {
+            "heading": "Not made for everyone.",
+            "heading_size": "h1"
+          }
+        },
+        "heading_XD3prV": {
+          "type": "heading",
+          "settings": {
+            "heading": "Made for women.",
+            "heading_size": "h1"
+          }
+        },
+        "text_jJFgFf": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Your body isn’t generic. Your supplements shouldn’t be either—Angel Dust combines complete hydration with women-specific micronutrients.</p>",
+            "text_style": "body"
+          }
+        },
+        "icon_with_text_VMwQhU": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "shopify://shop_images/div_8_1c6d25d1-3550-44ee-b9f1-0b6f95dee9ab.png",
+            "icon-text": "<p><strong>Common Deficiencies</strong><br/>Targeted support for the nutrients women need most</p>"
+          }
+        },
+        "icon_with_text_wRrRcQ": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "shopify://shop_images/div_7_b283da81-ea53-451c-8e5b-0fb42b3006fc.png",
+            "icon-text": "<p><strong>MTHFR-friendly</strong><br/>Methylated vitamins that work with your body, not against it</p>"
+          }
+        },
+        "icon_with_text_npVJpy": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "shopify://shop_images/div_6_25415a81-7feb-4b58-9930-283bcc8d47ca.png",
+            "icon-text": "<p><strong>Bioavailable forms</strong><br/>Premium, highly absorbable ingredients your body can effectively use</p>"
+          }
+        },
+        "icon_with_text_yGFiwC": {
+          "type": "icon_with_text",
+          "settings": {
+            "icon": "shopify://shop_images/div_5_df6c4eb4-d984-42a3-984e-52c6bbfcfbdc.png",
+            "icon-text": "<p><strong>All-in-one formula</strong><br/>A complete daily hydration & wellness blend–no more juggling multiple supplements</p>"
+          }
+        },
+        "button_9c8MxU": {
+          "type": "button",
+          "settings": {
+            "button_label": "Discover The Science",
+            "button_link": "#",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_PcntAB",
+        "heading_XD3prV",
+        "text_jJFgFf",
+        "icon_with_text_VMwQhU",
+        "icon_with_text_wRrRcQ",
+        "icon_with_text_npVJpy",
+        "icon_with_text_yGFiwC",
+        "button_9c8MxU"
+      ],
+      "custom_css": [
+        ".icon-text-container .cst-icon img {width: 60px; height: 60px;}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "custom-class": "img-text-home",
+        "image": "shopify://shop_images/div_8.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-2",
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "prelaunch_testimonials_TabPJU": {
+      "type": "prelaunch-testimonials",
+      "blocks": {
+        "testimonial_fK3xK7": {
+          "type": "testimonial",
+          "settings": {
+            "avatar": "shopify://shop_images/img.png",
+            "name": "Elena Rodriguez",
+            "title": "Physician, Mother of 2",
+            "quote": "As a physician, I'm incredibly selective about supplements. Angel Dust is the only hydration formula I recommend to my patients and take myself daily."
+          }
+        },
+        "testimonial_8qWNx8": {
+          "type": "testimonial",
+          "settings": {
+            "avatar": "shopify://shop_images/img_1.png",
+            "name": "Danely Chen",
+            "title": "Pharmacist & Researcher",
+            "quote": "The bioavailable forms and attention to female-specific deficiencies sets this apart. Finally, a supplement that understands women's unique needs."
+          }
+        },
+        "testimonial_wxCbgE": {
+          "type": "testimonial",
+          "settings": {
+            "avatar": "shopify://shop_images/img_2.png",
+            "name": "Mariely Santos",
+            "title": "Fitness Coach",
+            "quote": "My energy levels are through the roof! I've tried countless hydration products, but Angel Dust actually makes a noticeable difference in my performance."
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_fK3xK7",
+        "testimonial_8qWNx8",
+        "testimonial_wxCbgE"
+      ],
+      "name": "Pre-launch Testimonials",
+      "settings": {
+        "heading": "<h2>Trusted by practitioners, professionals, <br/>and women like you</h2>",
+        "subheading": ""
+      }
+    },
+    "multicolumn_HHUHxW": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_mbjMyb": {
+          "type": "column",
+          "settings": {
+            "bg-img": "shopify://shop_images/Rectangle_19.png",
+            "title": "Giving Back",
+            "text": "<h3>ADFW Scholarship Foundation</h3><p>Supporting women goes beyond wellness. Discover our scholarship opportunities and the inspiring leaders who’ve received them.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_wg3fqC": {
+          "type": "column",
+          "settings": {
+            "bg-img": "shopify://shop_images/Rectangle_19_1.png",
+            "title": "Our Story",
+            "text": "<h3>Women Deserve Better Hydration </h3><p>After experiencing this gap firsthand, co-founder Angely Jimenez was inspired to create something better.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_mbjMyb",
+        "column_wg3fqC"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "custom-class": "giving-back-sec",
+        "title": "",
+        "decs": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 2,
+        "column_alignment": "left",
+        "background_style": "none",
+        "color_scheme": "scheme-4",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "newsletter_wtbH9N": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_rB9WxR": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Join the Angel Dust Community</strong>",
+            "heading_size": "h1"
+          }
+        },
+        "paragraph_RQ7BMa": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Be the first to know about new products, exclusive offers.</p>"
+          }
+        },
+        "email_form_FAKGgR": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_rB9WxR",
+        "paragraph_RQ7BMa",
+        "email_form_FAKGgR"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52,
+        "custom_css_class": ""
+      }
+    }
+  },
+  "order": [
+    "image_banner_4bWqmr",
+    "multicolumn_FUyiQD",
+    "product_routine_GYpb3j",
+    "custom_multicolumn_gGTiTN",
+    "image_with_text_nTQtb7",
+    "prelaunch_testimonials_TabPJU",
+    "multicolumn_HHUHxW",
+    "newsletter_wtbH9N"
+  ]
+}

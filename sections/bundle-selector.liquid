@@ -1,0 +1,160 @@
+{% schema %}
+{
+  "name": "Bundle Selector",
+  "settings": [
+    {
+      "type": "product",
+      "id": "product_1",
+      "label": "Bundle Product 1"
+    },
+    {
+      "type": "product",
+      "id": "product_2",
+      "label": "Bundle Product 2"
+    },
+    {
+      "type": "text",
+      "id": "subscription_discount",
+      "label": "Subscription Discount (%)",
+      "default": "20"
+    }
+  ],
+  "presets": [
+    {
+        "name": "Bundle Selector"
+    }
+  ]
+}
+{% endschema %}
+
+<div class="bundle-wrapper" data-section="bundle">
+  <h3>Select Your Bundle Products</h3>
+
+  <div class="bundle-products">
+    {% assign p1 = all_products[section.settings.product_1] %}
+    {% assign p2 = all_products[section.settings.product_2] %}
+
+    <label class="bundle-option">
+      <input type="radio" name="bundle" checked
+        data-id="{{ p1.variants.first.id }}"
+        data-price="{{ p1.price }}">
+      <img src="{{ p1.featured_image | img_url: 'master' }}">
+      <span>{{ p1.title }}</span>
+    </label>
+
+    <span class="plus">+</span>
+
+    <label class="bundle-option">
+      <input type="radio" name="bundle"
+        data-id="{{ p2.variants.first.id }}"
+        data-price="{{ p2.price }}">
+      <img src="{{ p2.featured_image | img_url: 'master' }}">
+      <span>{{ p2.title }}</span>
+    </label>
+  </div>
+
+  <div class="bundle-price">
+    <strong>
+      $<span id="bundlePrice">
+        {{ p1.price | money_without_currency }}
+      </span>
+    </strong>
+  </div>
+
+  <div class="bundle-purchase">
+    <label>
+      <input type="radio" name="purchaseType" value="onetime" checked>
+      One-time purchase
+    </label>
+
+    <label>
+      <input type="radio" name="purchaseType" value="subscription">
+      Subscribe & save {{ section.settings.subscription_discount }}%
+    </label>
+  </div>
+
+  <button id="bundleAddToCart" class="btn">
+    ADD TO CART
+  </button>
+</div>
+
+<style>
+    .bundle-wrapper {
+  border: 1px solid #e5e5e5;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.bundle-products {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.bundle-option {
+  border: 1px solid #ddd;
+  padding: 10px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.bundle-option input {
+  display: none;
+}
+
+.bundle-option img {
+  max-width: 80px;
+}
+
+.plus {
+  font-size: 24px;
+}
+
+.bundle-purchase label {
+  display: block;
+  margin-top: 8px;
+}
+
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const bundleRadios = document.querySelectorAll('[name="bundle"]');
+  const purchaseRadios = document.querySelectorAll('[name="purchaseType"]');
+  const priceEl = document.getElementById("bundlePrice");
+  const addBtn = document.getElementById("bundleAddToCart");
+  const discount = 0.20;
+
+  function updatePrice() {
+    const selected = document.querySelector('[name="bundle"]:checked');
+    let price = parseInt(selected.dataset.price);
+
+    if (document.querySelector('[name="purchaseType"]:checked').value === 'subscription') {
+      price = Math.round(price * (1 - discount));
+    }
+
+    priceEl.innerText = (price / 100).toFixed(2);
+  }
+
+  bundleRadios.forEach(r => r.addEventListener("change", updatePrice));
+  purchaseRadios.forEach(r => r.addEventListener("change", updatePrice));
+
+  addBtn.addEventListener("click", function () {
+    const variantId = document.querySelector('[name="bundle"]:checked').dataset.id;
+
+    fetch('/cart/add.js', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        items: [{
+          id: variantId,
+          quantity: 1
+        }]
+      })
+    })
+    .then(res => res.json())
+    .then(() => {
+      window.location.href = '/cart';
+    });
+  });
+});
+</script>
